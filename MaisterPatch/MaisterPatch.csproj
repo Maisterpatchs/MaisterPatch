@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+    <Version>1.7.2</Version>
+    <Authors>Eduardo Maister</Authors>
+    <Copyright>Todos os direitos reservados.</Copyright>
+    <ApplicationIcon>MaisterPatch.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="MaisterPatch.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Usado apenas pelo monitor de FPS (eventos ETW de DirectX). O Visual Studio restaura sozinho. -->
+    <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" Version="3.*" />
+  </ItemGroup>
+
+</Project>
